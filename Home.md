@@ -5,8 +5,7 @@ Solution is:
 1.include `base: "/",` in vite.config.js
 AFTER including base:"/" in vite.config.js u may get missing plugins when u (npm run dev) so here r the solutions to install plugins
  
- 2.`npm install @vitejs/plugin-react --save-dev\n`
-
+ 2. `npm install @vitejs/plugin-react --save-dev\n`
  3.  `vite clear(FOR CLEARING CACHES)`
  4. `npm install vite@latest --save-dev\n`
  5.  `npm cache clean --force\npm install`
