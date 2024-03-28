@@ -1,4 +1,4 @@
-Welcome to the Problems-and-Solutions wiki!
+
 **Vite:after deploy in web browser(localhost:5173),Showing blank page**
 
 Solution is:
